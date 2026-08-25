@@ -309,16 +309,20 @@ p {
 }
 
 .nav-logo {
-  font-family: var(--font-heading);
-  font-weight: 900;
-  font-size: 1.5rem;
-  letter-spacing: -0.03em;
-  color: var(--text-primary);
+  display: flex;
+  align-items: center;
   transition: var(--transition-fast);
 }
 
-.nav-logo:hover {
-  color: var(--accent-orange);
+.logo-img {
+  height: 52px;
+  width: auto;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-logo:hover .logo-img {
+  transform: scale(1.05);
 }
 
 .nav-links {
@@ -2037,14 +2041,21 @@ p {
   gap: 3rem;
 }
 
-.footer-logo {
-  font-family: var(--font-heading);
-  font-weight: 900;
-  font-size: 1.8rem;
-  letter-spacing: -0.03em;
-  color: var(--text-primary);
+.footer-logo-link {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  transition: var(--transition-fast);
+}
+
+.footer-logo-img {
+  height: 85px;
+  width: auto;
   display: block;
-  margin-bottom: 1rem;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.footer-logo-link:hover .footer-logo-img {
+  transform: scale(1.03);
 }
 
 .footer-tagline {
