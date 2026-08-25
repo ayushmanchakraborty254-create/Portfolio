@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ayushman Chakraborty — a B.Tech student building AI-powered, full-stack and creative digital experiences.">
+  <meta name="author" content="Ayushman Chakraborty">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/ayushmanchakraborty254-create">
+  <meta property="og:title" content="Ayushman Chakraborty — AI Engineer in the Making">
+  <meta property="og:description" content="Portfolio of Ayushman Chakraborty — a B.Tech student building AI-powered, full-stack and creative digital experiences.">
+  <meta property="og:image" content="assets/profile.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Ayushman Chakraborty — AI Engineer in the Making">
+  <meta property="twitter:description" content="Portfolio of Ayushman Chakraborty — a B.Tech student building AI-powered, full-stack and creative digital experiences.">
+  <meta property="twitter:image" content="assets/profile.png">
+
+  <title>Ayushman Chakraborty — AI Engineer in the Making</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor-dot" id="cursor-dot"></div>
+  <div class="custom-cursor-ring" id="cursor-ring">
+    <span class="cursor-label" id="cursor-label"></span>
+  </div>
+
+  <!-- Noise Overlay -->
+  <div class="bg-noise"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo cursor-hover-interactive" id="nav-logo">AYUSHMAN</a>
+      <nav class="nav-links">
+        <a href="#work" class="nav-item cursor-hover-interactive">WORK</a>
+        <a href="#skills" class="nav-item cursor-hover-interactive">SKILLS</a>
+        <a href="#journey" class="nav-item cursor-hover-interactive">JOURNEY</a>
+        <a href="#about" class="nav-item cursor-hover-interactive">ABOUT</a>
+        <a href="#contact" class="nav-item cursor-hover-interactive">CONTACT</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta cursor-hover-interactive">LET'S TALK <span class="arrow">↗</span></a>
+      </div>
+      <!-- Hamburger Menu -->
+      <button class="nav-toggle cursor-hover-interactive" id="nav-toggle" aria-label="Toggle menu">
+        <span class="bar bar-top"></span>
+        <span class="bar bar-mid"></span>
+        <span class="bar bar-bottom"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav-links">
+      <a href="#work" class="mobile-nav-item">01 — WORK</a>
+      <a href="#skills" class="mobile-nav-item">02 — SKILLS</a>
+      <a href="#journey" class="mobile-nav-item">03 — JOURNEY</a>
+      <a href="#about" class="mobile-nav-item">04 — ABOUT</a>
+      <a href="#contact" class="mobile-nav-item">05 — CONTACT</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="https://github.com/ayushmanchakraborty254-create" target="_blank" rel="noopener" class="social-link">GITHUB ↗</a>
+      <a href="#" class="social-link">LINKEDIN ↗</a>
+      <a href="mailto:contact@ayushman.dev" class="social-link">EMAIL ↗</a>
+    </div>
+  </div>
+
+  <!-- Main Scroll Container -->
+  <main>
+    
+    <!-- HERO SECTION -->
+    <section class="hero reveal-fade-up" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge reveal-fade-up">
+            <span class="badge-dot"></span>
+            B.TECH STUDENT • ASPIRING AI ENGINEER • GRAPHICS & UI UX DESIGNER
+          </div>
+          <h1 class="hero-title reveal-fade-up">
+            BUILDING<br>
+            <span class="text-orange">INTELLIGENT</span><br>
+            EXPERIENCES.
+          </h1>
+          <p class="hero-description reveal-fade-up">
+            I build full-stack web applications, design premium UI/UX interfaces, and engineer intelligent software systems to solve complex digital challenges.
+          </p>
+          <div class="hero-ctas reveal-fade-up">
+            <a href="#work" class="btn btn-primary cursor-hover-project">VIEW MY WORK <span class="arrow">↗</span></a>
+            <a href="#contact" class="btn btn-secondary cursor-hover-interactive">LET'S CONNECT <span class="arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal-fade-up">
+          <div class="portrait-container cursor-hover-explore">
+            <div class="portrait-glow"></div>
+            <div class="portrait-frame">
+              <img src="assets/profile.png" alt="Ayushman Chakraborty Profile Picture" class="portrait-img">
+            </div>
+            <!-- Floating Metadata -->
+            <div class="floating-meta meta-left">
+              <div class="meta-tag">AI / UI UX / GRAPHICS</div>
+            </div>
+            <div class="floating-meta meta-right">
+              <div class="meta-tag">BUILD / EXPERIMENT / SHIP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <!-- INTRO STATEMENT SECTION -->
+    <section class="intro reveal-fade-up" id="intro">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-large-tags text-orange">
+            <span class="tag-word reveal-fade-up">CREATE.</span>
+            <span class="tag-word reveal-fade-up">LEARN.</span>
+            <span class="tag-word reveal-fade-up">BREAK.</span>
+            <span class="tag-word reveal-fade-up">REBUILD.</span>
+          </div>
+          <div class="intro-body reveal-fade-up">
+            <p class="intro-highlight">
+              "I don't just want to learn technology. I want to use it to build things people remember."
+            </p>
+            <p class="intro-text">
+              Engineering isn't about memorizing frameworks; it's about translating complex problems into robust, working architectures. Whether deploying convolutional networks or creating fluid frontend animations, I build with performance, scalability, and impact in mind.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK SECTION -->
+    <section class="work reveal-fade-up" id="work">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">01 — </span>
+            <h2 class="section-title">SELECTED WORK</h2>
+          </div>
+          <p class="section-subtitle">Things I've built, broken, rebuilt, and shipped.</p>
+        </div>
+
+        <div class="projects-list">
+          
+          <!-- PROJECT 01: RESONATE -->
+          <article class="project-item project-left" id="project-resonate">
+            <div class="project-info reveal-fade-up">
+              <span class="project-number text-orange">01</span>
+              <h3 class="project-name">RESONATE</h3>
+              <p class="project-category">MUSIC EXPERIENCE / WEB APPLICATION</p>
+              <p class="project-desc">
+                A seamless music experience web application focusing on high-fidelity audio playback and dynamic playlist synchronization. Built on React and Vite, the platform bridges active browser sessions using secure Google OAuth logins to maintain deep state integration across devices.
+              </p>
+              <ul class="project-tech">
+                <li>React</li>
+                <li>Vite</li>
+                <li>TypeScript</li>
+                <li>Google OAuth</li>
+                <li>Web Audio API</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://resonate-wine-six.vercel.app/" target="_blank" rel="noopener" class="btn-link cursor-hover-project">LIVE DEMO ↗</a>
+                <a href="https://github.com/ayushmanchakraborty254-create/Resonate" target="_blank" rel="noopener" class="btn-link cursor-hover-interactive">GITHUB ↗</a>
+              </div>
+            </div>
+            
+            <div class="project-visual-wrapper reveal-fade-up cursor-hover-project">
+              <div class="project-mockup" data-tilt>
+                <!-- Custom CSS UI Mockup representing Resonate interface -->
+                <div class="resonate-ui">
+                  <div class="app-sidebar">
+                    <div class="sidebar-logo"><span></span>Resonate</div>
+                    <div class="sidebar-nav">
+                      <span class="active">Discover</span>
+                      <span>Library</span>
+                      <span>Playlists</span>
+                    </div>
+                  </div>
+                  <div class="app-main">
+                    <div class="main-header">
+                      <div class="search-bar">Search tracks, artists...</div>
+                      <div class="user-profile"><img src="assets/profile.png" alt="User profile icon"></div>
+                    </div>
+                    <div class="main-body-container">
+                      <div class="playlist-featured">
+                        <div class="playlist-art">🎵</div>
+                        <div class="playlist-meta">
+                          <span class="meta-tag">PLAYLIST</span>
+                          <h4>Resonate Hot Hits</h4>
+                          <p>12 Tracks • Live Sync</p>
+                        </div>
+                      </div>
+                      <div class="songs-list">
+                        <div class="song-row active">
+                          <div class="song-art-small text-red">S</div>
+                          <div class="song-name-artist">
+                            <h6>Shape of You</h6>
+                            <p>Ed Sheeran</p>
+                          </div>
+                          <div class="sound-wave-active">
+                            <span class="bar-s"></span>
+                            <span class="bar-s"></span>
+                            <span class="bar-s"></span>
+                          </div>
+                        </div>
+                        <div class="song-row">
+                          <div class="song-art-small text-blue">U</div>
+                          <div class="song-name-artist">
+                            <h6>Uptown Funk</h6>
+                            <p>Bruno Mars</p>
+                          </div>
+                          <span class="duration">4:30</span>
+                        </div>
+                        <div class="song-row">
+                          <div class="song-art-small text-green">B</div>
+                          <div class="song-name-artist">
+                            <h6>Bad Guy</h6>
+                            <p>Billie Eilish</p>
+                          </div>
+                          <span class="duration">3:14</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="player-controls">
+                      <div class="track-info-mini">
+                        <div class="album-art-glow"></div>
+                        <div>
+                          <h6>Shape of You</h6>
+                          <p>Ed Sheeran</p>
+                        </div>
+                      </div>
+                      <div class="playback-bar-wrapper">
+                        <div class="playback-time">02:14 / 04:05</div>
+                        <div class="playback-slider"><div class="slider-progress"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: QUEUE-CURE -->
+          <article class="project-item project-right" id="project-queue-cure">
+            <div class="project-visual-wrapper reveal-fade-up cursor-hover-project">
+              <div class="project-mockup" data-tilt>
+                <!-- Custom CSS UI Mockup representing Queue-Cure interface -->
+                <div class="queue-cure-ui">
+                  <div class="dashboard-header">
+                    <div class="dashboard-logo"><span class="cross"></span>QueueCure</div>
+                    <div class="clinic-status">Clinic Status: <span class="status-indicator">Active</span></div>
+                  </div>
+                  <div class="dashboard-grid">
+                    <div class="db-card primary-card">
+                      <h5>ACTIVE QUEUE</h5>
+                      <div class="queue-number">04</div>
+                      <p>Patients waiting</p>
+                    </div>
+                    <div class="db-card">
+                      <h5>EST. WAIT TIME</h5>
+                      <div class="wait-time">12 <span class="time-unit">mins</span></div>
+                      <p>Average triage throughput</p>
+                    </div>
+                    <div class="queue-list-table">
+                      <div class="table-header">
+                        <span>Patient ID</span>
+                        <span>Name</span>
+                        <span>Status</span>
+                      </div>
+                      <div class="table-row">
+                        <span>#042</span>
+                        <span>Ayushman C.</span>
+                        <span class="status-pill calling">Calling</span>
+                      </div>
+                      <div class="table-row">
+                        <span>#043</span>
+                        <span>Rohan K.</span>
+                        <span class="status-pill waiting">Waiting</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info reveal-fade-up">
+              <span class="project-number text-orange">02</span>
+              <h3 class="project-name">QUEUE-CURE</h3>
+              <p class="project-category">HEALTHCARE TECHNOLOGY / CLINIC MANAGEMENT</p>
+              <p class="project-desc">
+                An intelligent healthcare triage system designed to optimize waiting-room delays. Built with React and Vite, the platform features dynamic priority sorting and real-time clinic queue metrics to keep clinical operations synchronized and patients informed.
+              </p>
+              <ul class="project-tech">
+                <li>React</li>
+                <li>Vite</li>
+                <li>JavaScript</li>
+                <li>SQL (Schema Engine)</li>
+                <li>CSS Grid</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://queue-cure-azure.vercel.app/" target="_blank" rel="noopener" class="btn-link cursor-hover-project">LIVE DEMO ↗</a>
+                <a href="https://github.com/ayushmanchakraborty254-create/Queue-Cure" target="_blank" rel="noopener" class="btn-link cursor-hover-interactive">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: BORROWED -->
+          <article class="project-item project-left" id="project-borrowed">
+            <div class="project-info reveal-fade-up">
+              <span class="project-number text-orange">03</span>
+              <h3 class="project-name">BORROWED</h3>
+              <p class="project-category">PEER MARKETPLACE / BACKEND DEVELOPMENT</p>
+              <p class="project-desc">
+                A localized peer-to-peer marketplace facilitating resource sharing. Built with a robust Flask Python backend, it integrates local SQLite persistence and simulates active transaction states, email notifications, and payment gateway responses.
+              </p>
+              <ul class="project-tech">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>SQLite</li>
+                <li>HTML5</li>
+                <li>CSS Modules</li>
+                <li>Auth Module</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/ayushmanchakraborty254-create/borrowed" target="_blank" rel="noopener" class="btn-link cursor-hover-interactive">GITHUB ↗</a>
+              </div>
+            </div>
+
+            <div class="project-visual-wrapper reveal-fade-up cursor-hover-project">
+              <div class="project-mockup" data-tilt>
+                <!-- Custom CSS UI Mockup representing borrowed interface -->
+                <div class="borrowed-ui">
+                  <div class="marketplace-nav">
+                    <span class="title">borrowed.</span>
+                    <div class="nav-user">User Dashboard</div>
+                  </div>
+                  <div class="marketplace-body">
+                    <div class="listing-card">
+                      <div class="listing-img-box">
+                        <span class="price-badge">$15/day</span>
+                      </div>
+                      <div class="listing-info">
+                        <h6>Sony Alpha camera</h6>
+                        <p class="sub-text">Offered by Adrish KB</p>
+                        <span class="avail-badge">Available</span>
+                      </div>
+                    </div>
+                    <div class="borrow-form">
+                      <h6>Submit Rental Request</h6>
+                      <div class="input-row">
+                        <label>Start Date</label>
+                        <span class="input-val">2026-08-26</span>
+                      </div>
+                      <button class="borrow-btn">Request Rental</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04: SNAKE REBORN -->
+          <article class="project-item project-right" id="project-snake-reborn">
+            <div class="project-visual-wrapper reveal-fade-up cursor-hover-project">
+              <div class="project-mockup" data-tilt>
+                <!-- Custom Canvas Retro Arena representing Snake Reborn -->
+                <div class="snake-arena-container">
+                  <div class="crt-screen">
+                    <div class="crt-scanline"></div>
+                    <div class="snake-menu-overlay" id="snake-menu-overlay">
+                      <div class="overlay-glow"></div>
+                      <div class="game-title-glow">SNAKE // REBORN</div>
+                      <div class="game-modes-list">
+                        <div class="mode-row active"><span class="cursor">&gt;</span> CLASSIC MODE</div>
+                        <div class="mode-row"><span class="cursor">&nbsp;</span> ENDLESS MODE</div>
+                        <div class="mode-row"><span class="cursor">&nbsp;</span> SURVIVAL MODE</div>
+                        <div class="mode-row"><span class="cursor">&nbsp;</span> ZEN MODE</div>
+                      </div>
+                      <div class="overlay-cta-text">HOVER TO PLAY</div>
+                      <div class="overlay-stats">BEST SCORE: 4,850</div>
+                    </div>
+                    <div class="arena-header">
+                      <div class="score-display">SCORE: <span id="snake-preview-score">000</span></div>
+                      <div class="mode-display">ENDLESS MODE</div>
+                    </div>
+                    <canvas id="snake-preview-canvas" width="400" height="250"></canvas>
+                    <div class="arena-footer">
+                      <span>VITE // CANVAS // WEB AUDIO</span>
+                      <span class="retro-blink">HOVER TO RUN SCRIPT</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info reveal-fade-up">
+              <span class="project-number text-orange">04</span>
+              <h3 class="project-name">SNAKE REBORN</h3>
+              <p class="project-category">INTERACTIVE EXPERIENCE / CREATIVE ENGINEERING</p>
+              <p class="project-desc">
+                An atmospheric, modern arcade reimagining of the classic snake game. Built using pure high-performance 2D Canvas APIs, custom procedural synthesizers (via the Web Audio API), multiple game modes (Zen, Survival, Challenges), and local persistence, it demonstrates responsive frontend micro-interactions and audio design.
+              </p>
+              <ul class="project-tech">
+                <li>JavaScript (ES6)</li>
+                <li>HTML5 Canvas</li>
+                <li>Web Audio API</li>
+                <li>Vite</li>
+                <li>LocalStorage</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://snake-reborn.vercel.app/" target="_blank" rel="noopener" class="btn-link cursor-hover-project">PLAY GAME ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILDING TOWARD AI SECTION -->
+    <section class="ai-direction reveal-fade-up" id="ai-direction">
+      <div class="container reveal-fade-up">
+        <span class="section-num text-orange">02 — </span>
+        <h2 class="section-title">BUILDING TOWARD AI</h2>
+        <div class="ai-grid">
+          <div class="ai-title-column">
+            <h3 class="ai-big-text text-orange">AI<br>ENGINEER</h3>
+          </div>
+          <div class="ai-statement-column">
+            <p class="ai-statement">
+              "I'm building stronger foundations in programming, data structures & algorithms (DSA), Machine Learning, and intelligent software systems while continuing to ship real products."
+            </p>
+            <div class="ai-pillars">
+              <div class="pillar">
+                <h4>01 / Foundations</h4>
+                <p>Advanced study of algorithms, structural complexity, and relational databases to support large model parsing pipelines.</p>
+              </div>
+              <div class="pillar">
+                <h4>02 / Architecture</h4>
+                <p>Deploying RAG layers, vector database integrations, and customized agent structures to create operational tools, not just chatbots.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILT UNDER PRESSURE: HACKATHON SECTION -->
+    <section class="hackathon reveal-fade-up" id="hackathon">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">03 — </span>
+            <h2 class="section-title">BUILT UNDER PRESSURE</h2>
+          </div>
+          <p class="section-subtitle">Rapid building constraints and hackathon structures.</p>
+        </div>
+
+        <div class="hackathon-grid">
+          <div class="hackathon-card reveal-fade-up">
+            <div class="hackathon-header">
+              <span class="location">SMART INDIA HACKATHON</span>
+              <span class="project-tag">FARM_FIT</span>
+            </div>
+            <h3 class="hackathon-title">AI Agricultural Diagnostics Portal</h3>
+            <p class="hackathon-desc">
+              Developed a specialized local-language diagnostic system for farmers under heavy timeline constraints. The app parses regional dialects into text queries, retrieves indexed localized recommendations through an embedded RAG pipeline, and triggers automated SMS crop alarms.
+            </p>
+            
+            <div class="hackathon-flow">
+              <div class="flow-step">
+                <span class="step-icon">🎙️</span>
+                <span class="step-name">Local Audio Input</span>
+              </div>
+              <div class="flow-arrow">→</div>
+              <div class="flow-step">
+                <span class="step-icon">🤖</span>
+                <span class="step-name">Voice-to-Text & Translate</span>
+              </div>
+              <div class="flow-arrow">→</div>
+              <div class="flow-step">
+                <span class="step-icon">📚</span>
+                <span class="step-name">RAG Knowledge Engine</span>
+              </div>
+              <div class="flow-arrow">→</div>
+              <div class="flow-step">
+                <span class="step-icon">📊</span>
+                <span class="step-name">Analytics & Alerts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS I BUILD WITH: SKILLS SECTION -->
+    <section class="skills reveal-fade-up" id="skills">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">04 — </span>
+            <h2 class="section-title">TOOLS I BUILD WITH</h2>
+          </div>
+          <p class="section-subtitle">Modern stacks and analytical toolsets representing my active development cycle.</p>
+        </div>
+
+        <div class="skills-grid reveal-fade-up">
+          <div class="skills-category">
+            <h4>LANGUAGES</h4>
+            <div class="skills-words" id="skills-languages">
+              <span class="skill-word cursor-hover-interactive" data-weight="9">Python</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">C</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">C++</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">JavaScript</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <h4>WEB DEVELOPMENT</h4>
+            <div class="skills-words" id="skills-web">
+              <span class="skill-word cursor-hover-interactive" data-weight="9">HTML5</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">CSS3</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">HTML</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">CSS</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">JavaScript</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">React</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Node.js</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="7">Express</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Vite</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="7">Flask</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <h4>AI & DATA</h4>
+            <div class="skills-words" id="skills-ai">
+              <span class="skill-word cursor-hover-interactive" data-weight="9">Machine Learning</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">Artificial Intelligence</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">RAG</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">AI APIs</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Voice / Language Processing</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Deep Learning</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">RAG Pipelines</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="7">Vector Databases</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">Data Structures & Algorithms</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Problem Solving</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">AI APIs Integration</span>
+            </div>
+          </div>
+          <div class="skills-category">
+            <h4>DEVELOPER TOOLS</h4>
+            <div class="skills-words" id="skills-tools">
+              <span class="skill-word cursor-hover-interactive" data-weight="9">Git</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="9">GitHub</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">Vercel</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="7">Figma</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="8">UI/UX Design</span>
+              <span class="skill-word cursor-hover-interactive" data-weight="7">Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE JOURNEY SO FAR SECTION -->
+    <section class="journey reveal-fade-up" id="journey">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">05 — </span>
+            <h2 class="section-title">THE JOURNEY SO FAR</h2>
+          </div>
+          <p class="section-subtitle">Key architectural milestones and engineering phases.</p>
+        </div>
+
+        <div class="journey-timeline reveal-fade-up">
+          
+          <div class="timeline-item">
+            <div class="timeline-marker"><div class="marker-dot"></div></div>
+            <div class="timeline-content">
+              <span class="timeline-year text-orange">Present</span>
+              <h4>AI Engineering & Research</h4>
+              <p>Expanding domain experience in advanced ML workflows, Neural Architectures, and Retrieval-Augmented Generation systems, merging them with existing full-stack architectures.</p>
+            </div>
+          </div>
+
+          <!-- 2025 milestone removed -->
+
+          <div class="timeline-item">
+            <div class="timeline-marker"><div class="marker-dot"></div></div>
+            <div class="timeline-content">
+              <span class="timeline-year text-orange">2024</span>
+              <h4>Hackathon Integration</h4>
+              <p>Designed and triaged prototype solutions under extreme timeline constraints at the Smart India Hackathon, deploying localized translation layers for regional crop management platforms.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker"><div class="marker-dot"></div></div>
+            <div class="timeline-content">
+              <span class="timeline-year text-orange">2023</span>
+              <h4>Visual Design & Media Identity</h4>
+              <p>Developed core creative direction and brand identities for college digital communities like APERTURE, learning layout theory, spatial framing, and color composition.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker"><div class="marker-dot"></div></div>
+            <div class="timeline-content">
+              <span class="timeline-year text-orange">2022</span>
+              <h4>B.Tech Computer Science Core</h4>
+              <p>Began formal engineering foundation, focusing on core programming paradigms, data structures, algorithms, and logical computational systems.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB PROFILE SECTION -->
+    <section class="github-section reveal-fade-up" id="github-section">
+      <div class="container reveal-fade-up">
+        <h2 class="github-big-headline text-orange">CODE IS WHERE THE IDEAS BECOME REAL.</h2>
+        <div class="github-cta-box">
+          <p>Explore my repositories, view commit structures, and inspect active branches.</p>
+          <a href="https://github.com/ayushmanchakraborty254-create" target="_blank" rel="noopener" class="btn btn-primary cursor-hover-project">EXPLORE MY GITHUB <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND CODE SECTION -->
+    <section class="beyond-code reveal-fade-up" id="beyond-code">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">06 — </span>
+            <h2 class="section-title">BEYOND CODE</h2>
+          </div>
+          <p class="section-subtitle">Visual geometry and artistic frame design.</p>
+        </div>
+
+        <div class="beyond-grid">
+          <div class="beyond-content reveal-fade-up">
+            <h3 class="beyond-title">Creative Identity & Media Framing</h3>
+            <p class="beyond-text">
+              I view photography and layout design as software frontends: they dictate where a user's focus rests. My involvement as a leading creative voice in our college photography community, <strong>APERTURE</strong>, allowed me to design brand styles and composition guides that merge technical precision with aesthetic balance.
+            </p>
+            <div class="filmstrip-indicator">
+              <span>FILM CODENAME: AP-2026</span>
+              <span>120 ROLL FORMAT</span>
+            </div>
+          </div>
+          
+          <div class="beyond-visual reveal-fade-up cursor-hover-explore">
+            <div class="filmstrip-wrapper">
+              <div class="filmstrip-border strip-top"></div>
+              <div class="filmstrip-frame">
+                <img src="assets/profile.png" alt="Photography composition sample crop" class="film-img">
+                <div class="film-overlay"></div>
+                <div class="film-annotation">APERTURE // REFRACTED LIGHT STUDY</div>
+              </div>
+              <div class="filmstrip-border strip-bottom"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO'S BEHIND THE CODE (ABOUT) SECTION -->
+    <section class="about reveal-fade-up" id="about">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div>
+            <span class="section-num text-orange">07 — </span>
+            <h2 class="section-title">WHO'S BEHIND THE CODE?</h2>
+          </div>
+          <p class="section-subtitle">Authenticity built, line by line.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-statement-box reveal-fade-up">
+            <h3 class="about-lead text-orange">Ayushman Chakraborty</h3>
+            <p class="about-bio">
+              I am an aspiring engineer studying B.Tech Computer Science, building digital products with a creative edge.
+            </p>
+            <p class="about-text">
+              Instead of copying tutorial code blocks, I focus on constructing tangible products from scratch. This approach forces me to debug server runtimes, configure database schema configurations, optimize rendering frames, and deploy RAG vector pipelines. 
+            </p>
+            <p class="about-text">
+              When I am not debugging code, I capture structural perspectives with my camera, applying the same principles of contrast, spacing, and rhythm that inform my digital UX designs.
+            </p>
+            
+            <div class="academic-context-info" style="margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+              <span class="card-label" style="color: var(--accent-orange); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;">ACADEMIC CONTEXT</span>
+              <h4 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; margin: 0 0 0.25rem 0; color: var(--text-primary);">2nd Year B.Tech in Information Technology</h4>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1rem 0; font-weight: 500;">Government College of Engineering and Ceramic Technology</p>
+              <p class="about-text" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.25rem;">
+                Currently building fundamental knowledge in computer systems, relational queries, and concurrent data pipelines. Actively working on projects that combine modern web stacks with backends to prepare for real-world engineering challenges.
+              </p>
+              
+              <span class="card-label" style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem;">CORE ACADEMIC FOCUS</span>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem;">
+                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-primary);">
+                  <span style="color: var(--accent-orange);">▹</span> Algorithms & Structures
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-primary);">
+                  <span style="color: var(--accent-orange);">▹</span> Database Architecture
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-primary);">
+                  <span style="color: var(--accent-orange);">▹</span> Full-Stack System Design
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-primary);">
+                  <span style="color: var(--accent-orange);">▹</span> Applied AI Workflows
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-portrait-box reveal-fade-up">
+            <div class="about-photo-frame">
+              <img src="assets/profile.png" alt="Ayushman Chakraborty in close up" class="about-photo">
+            </div>
+            <div class="about-details-card">
+              <div class="detail-row"><span>ROLE</span><strong>Aspiring AI Engineer / UI UX Designer</strong></div>
+              <div class="detail-row"><span>EDUCATION</span><strong>B.Tech in Information Technology Student</strong></div>
+              <div class="detail-row"><span>INTERESTS</span><strong>UI/UX / Graphics Design / AI Engineering / Photography</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact reveal-fade-up" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-header reveal-fade-up">
+          <span class="section-num text-orange">08 — </span>
+          <h2 class="contact-big-title">LET'S BUILD<br>SOMETHING<br><span class="text-orange">MEMORABLE.</span></h2>
+          <p class="contact-lead">Have an ambitious system to design, an AI product to build, or simply want to talk code?</p>
+          
+          <div class="contact-cards-grid">
+            <a href="mailto:ayushman.chakraborty254@gmail.com" class="contact-card cursor-hover-interactive">
+              <div class="card-left">
+                <span class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </span>
+                <div class="card-text">
+                  <span class="card-label">EMAIL ID</span>
+                  <span class="card-value">ayushman.chakraborty254@gmail.com</span>
+                </div>
+              </div>
+            </a>
+            
+            <a href="https://t.me/Ayushman254" target="_blank" rel="noopener" class="contact-card cursor-hover-interactive with-qr">
+              <div class="card-left">
+                <span class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </span>
+                <div class="card-text">
+                  <span class="card-label">TELEGRAM</span>
+                  <span class="card-value">t.me/Ayushman254</span>
+                </div>
+              </div>
+              <div class="card-qr">
+                <img src="assets/telegram-qr-square.jpg" alt="Telegram QR">
+              </div>
+            </a>
+            
+            <a href="https://www.instagram.com/_ayushman.chakraborty007_?igsi=MWU4dWliNWZqN3d5aQ==" target="_blank" rel="noopener" class="contact-card cursor-hover-interactive with-qr">
+              <div class="card-left">
+                <span class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </span>
+                <div class="card-text">
+                  <span class="card-label">INSTAGRAM</span>
+                  <span class="card-value">@_ayushman.chakraborty007_</span>
+                </div>
+              </div>
+              <div class="card-qr">
+                <img src="assets/instagram-qr-square.jpg" alt="Instagram QR">
+              </div>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/ayushmanchakraborty254/" target="_blank" rel="noopener" class="contact-card cursor-hover-interactive">
+              <div class="card-left">
+                <span class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </span>
+                <div class="card-text">
+                  <span class="card-label">LINKEDIN</span>
+                  <span class="card-value">ayushmanchakraborty254</span>
+                </div>
+              </div>
+            </a>
+            
+            <a href="https://github.com/ayushmanchakraborty254-create" target="_blank" rel="noopener" class="contact-card cursor-hover-interactive">
+              <div class="card-left">
+                <span class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </span>
+                <div class="card-text">
+                  <span class="card-label">GITHUB</span>
+                  <span class="card-value">ayushmanchakraborty254-create</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-box reveal-fade-up">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="form-name">YOUR NAME</label>
+              <input type="text" id="form-name" placeholder="Enter your name" required class="cursor-hover-interactive">
+            </div>
+            <div class="form-group">
+              <label for="form-email">YOUR EMAIL</label>
+              <input type="email" id="form-email" placeholder="Enter your email address" required class="cursor-hover-interactive">
+            </div>
+            <div class="form-group">
+              <label for="form-msg">YOUR MESSAGE</label>
+              <textarea id="form-msg" rows="5" placeholder="What are we building?" required class="cursor-hover-interactive"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary cursor-hover-project" id="btn-submit">
+              SEND MESSAGE <span class="arrow">↗</span>
+            </button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-left">
+        <span class="footer-logo">AYUSHMAN</span>
+        <p class="footer-tagline">BUILD. EXPERIMENT. SHIP. LEARN. REPEAT.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="https://github.com/ayushmanchakraborty254-create" target="_blank" rel="noopener" class="cursor-hover-interactive">GITHUB</a>
+          <a href="https://www.linkedin.com/in/ayushmanchakraborty254/" target="_blank" rel="noopener" class="cursor-hover-interactive">LINKEDIN</a>
+          <a href="https://www.instagram.com/_ayushman.chakraborty007_?igsi=MWU4dWliNWZqN3d5aQ==" target="_blank" rel="noopener" class="cursor-hover-interactive">INSTAGRAM</a>
+          <a href="https://t.me/Ayushman254" target="_blank" rel="noopener" class="cursor-hover-interactive">TELEGRAM</a>
+          <a href="mailto:ayushman.chakraborty254@gmail.com" class="cursor-hover-interactive">EMAIL</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Ayushman Chakraborty. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Core -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
